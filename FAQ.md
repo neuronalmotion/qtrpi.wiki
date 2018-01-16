@@ -60,7 +60,7 @@ QtRpi requires a couple of tasks to be properly installed on both your computer 
 ```
 32-bit linux host is currently not supported
 ```
-
+[![Alt text](https://img.youtube.com/vi/YYOjdwT5UuQ/0.jpg)](https://www.youtube.com/watch?v=YYOjdwT5UuQ)
 ## 1. Clone the repository on your computer
 ```bash
 git clone https://github.com/neuronalmotion/qtrpi.git
@@ -146,5 +146,5 @@ sudo apt-get install gdb-multiarch
 We assume that your QtRpi is already properly installed (on your computer and Raspberry Pi).
 
 This video targets a Raspberry Pi 3, but you can use any supported version of Raspberry Pi (1, 2, 3)
-
+[![Alt text](https://img.youtube.com/vi/1d2bh7iUKNc/0.jpg)](https://www.youtube.com/watch?v=1d2bh7iUKNc)
 
