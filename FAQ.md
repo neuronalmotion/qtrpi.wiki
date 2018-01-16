@@ -146,5 +146,6 @@ sudo apt-get install gdb-multiarch
 We assume that your QtRpi is already properly installed (on your computer and Raspberry Pi).
 
 This video targets a Raspberry Pi 3, but you can use any supported version of Raspberry Pi (1, 2, 3)
+
 [![Alt text](https://img.youtube.com/vi/1d2bh7iUKNc/0.jpg)](https://www.youtube.com/watch?v=1d2bh7iUKNc)
 
