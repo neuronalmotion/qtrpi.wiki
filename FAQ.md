@@ -74,8 +74,8 @@ The script supports multiple versions of Qt and Raspberry Pi. If you want to ins
 | Name | Description | Supported values | Default value |
 | ---- | ----------- | ---------------- | ------------- |
 | QTRPI_QT_VERSION | The version of the Qt framework | 5.6.2<br/> 5.7.0 | 5.7.0 |
-| QTRPI_TARGET_DEVICE | The version of the Raspberry Pi board | linux-rasp-pi-g++<br/> linux-rasp-pi2-g++ <br/>linux-rpi3-g++  | linux-rasp-pi2-g++ |
-| QTRPI_TARGET_HOST | TThe Raspberry Pi SSH host name (usually the IP of your board) | user@ip | None |
+| QTRPI_TARGET_DEVICE | The version of the Raspberry Pi board | linux-rasp-pi-g++<br/> linux-rasp-pi2-g++<br/> linux-rpi3-g++ | linux-rasp-pi2-g++ |
+| QTRPI_TARGET_HOST | The Raspberry Pi SSH host name (usually the IP of your board) | user@ip | None |
 
 Here is an example to configure qtrpi with Qt 5.6.2 on a Raspberry Pi 3 (you can do this in your terminal or add it to your **/home/user/.bashrc**):
 
